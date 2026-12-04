@@ -1,0 +1,75 @@
+{
+  "model_name": "RandomForestClassifier",
+  "feature_names": [
+    "CreditScore",
+    "Age",
+    "Tenure",
+    "Balance",
+    "NumOfProducts",
+    "HasCrCard",
+    "IsActiveMember",
+    "EstimatedSalary",
+    "is_multi_product_risk",
+    "is_high_risk",
+    "is_zero_balance",
+    "balance_to_salary_ratio",
+    "RSI",
+    "Geography_Germany",
+    "Geography_Spain",
+    "Gender_Male"
+  ],
+  "base_feature_cols": [
+    "CreditScore",
+    "Age",
+    "Tenure",
+    "Balance",
+    "NumOfProducts",
+    "HasCrCard",
+    "IsActiveMember",
+    "EstimatedSalary",
+    "is_multi_product_risk",
+    "is_high_risk",
+    "is_zero_balance",
+    "balance_to_salary_ratio",
+    "RSI"
+  ],
+  "geo_gender_cols": [
+    "Geography_Germany",
+    "Geography_Spain",
+    "Gender_Male"
+  ],
+  "metrics": {
+    "roc_auc": 0.8636,
+    "optimal_threshold": 0.55,
+    "f1_at_optimal_threshold": 0.6275,
+    "precision": 0.6387,
+    "recall": 0.6167,
+    "accuracy": 0.851,
+    "cv_mean_roc_auc": 0.8581
+  },
+  "feature_importances": {
+    "Age": 0.2883,
+    "RSI": 0.1621,
+    "NumOfProducts": 0.1165,
+    "Balance": 0.0715,
+    "EstimatedSalary": 0.0535,
+    "CreditScore": 0.0524,
+    "balance_to_salary_ratio": 0.0522,
+    "is_multi_product_risk": 0.0495,
+    "Geography_Germany": 0.0416,
+    "Tenure": 0.0299,
+    "is_high_risk": 0.0223,
+    "IsActiveMember": 0.0185,
+    "Gender_Male": 0.0175,
+    "is_zero_balance": 0.0096,
+    "Geography_Spain": 0.008,
+    "HasCrCard": 0.0068
+  },
+  "hyperparameters": {
+    "n_estimators": 200,
+    "max_depth": 10,
+    "min_samples_split": 8,
+    "min_samples_leaf": 4,
+    "class_weight": "balanced_subsample"
+  }
+}
